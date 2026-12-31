@@ -2,7 +2,7 @@
 const index = ref(0)
 const shown = ref(tipAt(0))
 function next() {
-  index.value += 1
+  index.value = (index.value + 1) % tips.length
   shown.value = tipAt(index.value)
 }
 </script>
